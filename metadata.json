@@ -1,0 +1,6 @@
+{
+  "name": "VoxForge",
+  "description": "Turn 20,000-word scripts into speech with hybrid AI and offline voices, built-in playback, and MP3/WAV export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

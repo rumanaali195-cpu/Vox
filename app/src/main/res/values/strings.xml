@@ -1,0 +1,81 @@
+<resources>
+    <string name="app_name">VoxForge</string>
+    <string name="tagline">20,000-word speech studio</string>
+
+    <!-- Navigation -->
+    <string name="nav_studio">Studio</string>
+    <string name="nav_voices">Voices</string>
+    <string name="nav_library">Library</string>
+
+    <!-- Studio -->
+    <string name="studio_title">VoxForge</string>
+    <string name="studio_subtitle">Long-form TTS Mastering</string>
+    <string name="action_import_file">Import .TXT</string>
+    <string name="action_sample_script">Load Sample</string>
+    <string name="action_clear_script">Clear</string>
+    <string name="action_save_project">Save Draft</string>
+    <string name="action_generate_export">Generate &amp; Export</string>
+    <string name="label_script_title">Project Title</string>
+    <string name="placeholder_script_title">Untitled Manuscript</string>
+    <string name="placeholder_script_body">Paste up to 20,000+ words, write chapters, or import a .TXT / .MD document…</string>
+    <string name="label_capacity_meter">CAPACITY</string>
+    <string name="label_words">WORDS</string>
+    <string name="label_est_duration">EST. TIME</string>
+    <string name="label_chunks">CHUNKS</string>
+    <string name="label_active_voice">Active Voice</string>
+    <string name="action_change_voice">Change</string>
+
+    <!-- Voices -->
+    <string name="voices_title">Voice Console</string>
+    <string name="voices_subtitle">Hybrid AI &amp; offline device voices</string>
+    <string name="filter_all">All</string>
+    <string name="filter_ai">AI Studio</string>
+    <string name="filter_offline">Offline</string>
+    <string name="label_speed">Speed</string>
+    <string name="label_pitch">Pitch</string>
+    <string name="action_preview_voice">Preview</string>
+    <string name="action_stop_preview">Stop</string>
+    <string name="label_voice_selected">Selected</string>
+
+    <!-- Export -->
+    <string name="export_title">Export Studio</string>
+    <string name="export_format">Format</string>
+    <string name="export_quality">Quality Preset</string>
+    <string name="export_filename">File Name</string>
+    <string name="export_est_size">Estimated Size</string>
+    <string name="export_free_space">Available Storage</string>
+    <string name="action_start_render">Start Render</string>
+    <string name="action_cancel_render">Cancel</string>
+    <string name="action_switch_offline">Use Offline Voice</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_done">Done</string>
+
+    <!-- Library -->
+    <string name="library_title">Local Library</string>
+    <string name="library_subtitle">Saved drafts &amp; exported audio</string>
+    <string name="tab_exports">Exports</string>
+    <string name="tab_drafts">Drafts</string>
+    <string name="empty_exports_title">No exported audio yet</string>
+    <string name="empty_exports_body">Paste a script in Studio and render your first MP3 or WAV file.</string>
+    <string name="empty_drafts_title">No saved drafts yet</string>
+    <string name="empty_drafts_body">Save scripts locally to revisit, edit, or re-export anytime — no sign-in required.</string>
+    <string name="action_download">Download</string>
+    <string name="action_save_as">Save As</string>
+    <string name="action_share">Share</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_open_studio">Open in Studio</string>
+    <string name="msg_downloaded">Saved to Downloads/VoxForge</string>
+    <string name="msg_saved_draft">Draft saved to local library</string>
+    <string name="msg_confirm_delete">Delete this item permanently from your device?</string>
+
+    <!-- Player -->
+    <string name="cd_play">Play audio</string>
+    <string name="cd_pause">Pause audio</string>
+    <string name="cd_rewind_15">Rewind 10 seconds</string>
+    <string name="cd_forward_30">Forward 30 seconds</string>
+    <string name="cd_close_player">Close player</string>
+    <string name="cd_expand_player">Expand player</string>
+    <string name="cd_collapse_player">Collapse player</string>
+    <string name="cd_hero_banner">VoxForge dark mastering studio hero art</string>
+    <string name="cd_empty_library">Studio headphones with glowing soundwave discs</string>
+</resources>
